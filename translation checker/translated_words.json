@@ -1,0 +1,3448 @@
+{
+    "alf": {
+        "2": [
+            {
+                "arabic_word": "لا",
+                "english_translation": "No.",
+                "phonetic_pronunciation": "lA"
+            },
+            {
+                "arabic_word": "ما",
+                "english_translation": "What?",
+                "phonetic_pronunciation": "mA"
+            },
+            {
+                "arabic_word": "ها",
+                "english_translation": "Ha!",
+                "phonetic_pronunciation": "hA"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبا",
+                "english_translation": "Aba.",
+                "phonetic_pronunciation": "MbA"
+            },
+            {
+                "arabic_word": "آتا",
+                "english_translation": "Ata.",
+                "phonetic_pronunciation": "MtA"
+            },
+            {
+                "arabic_word": "آحا",
+                "english_translation": "Uh-huh.",
+                "phonetic_pronunciation": "MHA"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبتا",
+                "english_translation": "Aptah.",
+                "phonetic_pronunciation": "MbtA"
+            },
+            {
+                "arabic_word": "آبرا",
+                "english_translation": "Abra.",
+                "phonetic_pronunciation": "MbrA"
+            },
+            {
+                "arabic_word": "آبقا",
+                "english_translation": "Stay.",
+                "phonetic_pronunciation": "MbqA"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آبادا",
+                "english_translation": "Abadda.",
+                "phonetic_pronunciation": "MbAdA"
+            },
+            {
+                "arabic_word": "آبارا",
+                "english_translation": "Abara",
+                "phonetic_pronunciation": "MbArA"
+            },
+            {
+                "arabic_word": "آبدها",
+                "english_translation": "Exterminate her.",
+                "phonetic_pronunciation": "MbdhA"
+            }
+        ]
+    },
+    "hlf": {
+        "2": [
+            {
+                "arabic_word": "طأ",
+                "english_translation": "I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I-I.",
+                "phonetic_pronunciation": "TO"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أبأ",
+                "english_translation": "Father.",
+                "phonetic_pronunciation": "ObO"
+            },
+            {
+                "arabic_word": "أجأ",
+                "english_translation": "Oh, yeah.",
+                "phonetic_pronunciation": "OjO"
+            },
+            {
+                "arabic_word": "أشأ",
+                "english_translation": "Wha...",
+                "phonetic_pronunciation": "OcO"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأشأ",
+                "english_translation": "I don't...",
+                "phonetic_pronunciation": "OOcO"
+            },
+            {
+                "arabic_word": "أأطأ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OOTO"
+            },
+            {
+                "arabic_word": "أأنأ",
+                "english_translation": "I'm...",
+                "phonetic_pronunciation": "OOnO"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبدأ",
+                "english_translation": "I'm on it.",
+                "phonetic_pronunciation": "OObdO"
+            },
+            {
+                "arabic_word": "أأبذأ",
+                "english_translation": "I'm disgusting.",
+                "phonetic_pronunciation": "OObVO"
+            },
+            {
+                "arabic_word": "أأبرأ",
+                "english_translation": "I'm not.",
+                "phonetic_pronunciation": "OObrO"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتأتأ",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "OOtOtO"
+            },
+            {
+                "arabic_word": "أأتبرأ",
+                "english_translation": "I'm not.",
+                "phonetic_pronunciation": "OOtbrO"
+            },
+            {
+                "arabic_word": "أأتبوأ",
+                "english_translation": "I'm taking over.",
+                "phonetic_pronunciation": "OOtbwO"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتباطأ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OOtbATO"
+            },
+            {
+                "arabic_word": "أأتفاجأ",
+                "english_translation": "I'm surprised.",
+                "phonetic_pronunciation": "OOtfAjO"
+            },
+            {
+                "arabic_word": "أأتلألأ",
+                "english_translation": "Am I glistening?",
+                "phonetic_pronunciation": "OOtlOlO"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "بالمبتدأ",
+                "english_translation": "The rookie.",
+                "phonetic_pronunciation": "bAlmbtdO"
+            },
+            {
+                "arabic_word": "فالمبتدأ",
+                "english_translation": "The rookie.",
+                "phonetic_pronunciation": "fAlmbtdO"
+            },
+            {
+                "arabic_word": "فبالأجرأ",
+                "english_translation": "I dare.",
+                "phonetic_pronunciation": "fbAlOjrO"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "فبالمبتدأ",
+                "english_translation": "First of all...",
+                "phonetic_pronunciation": "fbAlmbtdO"
+            },
+            {
+                "arabic_word": "فكالمبتدأ",
+                "english_translation": "As a rookie.",
+                "phonetic_pronunciation": "fkAlmbtdO"
+            },
+            {
+                "arabic_word": "وبالمبتدأ",
+                "english_translation": "And a rookie.",
+                "phonetic_pronunciation": "wbAlmbtdO"
+            }
+        ]
+    },
+    "aaa": {
+        "2": [
+            {
+                "arabic_word": "طآ",
+                "english_translation": "I-I-I-I-I-I-I-I...",
+                "phonetic_pronunciation": "TM"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "بذآ",
+                "english_translation": "So...",
+                "phonetic_pronunciation": "bVM"
+            },
+            {
+                "arabic_word": "برآ",
+                "english_translation": "Oh, shit.",
+                "phonetic_pronunciation": "brM"
+            },
+            {
+                "arabic_word": "بسآ",
+                "english_translation": "It's okay.",
+                "phonetic_pronunciation": "bsM"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أبذآ",
+                "english_translation": "Sloppy.",
+                "phonetic_pronunciation": "ObVM"
+            },
+            {
+                "arabic_word": "أبرآ",
+                "english_translation": "Abra.",
+                "phonetic_pronunciation": "ObrM"
+            },
+            {
+                "arabic_word": "أبسآ",
+                "english_translation": "Oops.",
+                "phonetic_pronunciation": "ObsM"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبدآ",
+                "english_translation": "Never.",
+                "phonetic_pronunciation": "OObdM"
+            },
+            {
+                "arabic_word": "أأبرآ",
+                "english_translation": "Abras.",
+                "phonetic_pronunciation": "OObrM"
+            },
+            {
+                "arabic_word": "أأبطآ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OObTM"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أابتدآ",
+                "english_translation": "Go on.",
+                "phonetic_pronunciation": "OAbtdM"
+            },
+            {
+                "arabic_word": "أاجترآ",
+                "english_translation": "You know what?",
+                "phonetic_pronunciation": "OAjtrM"
+            },
+            {
+                "arabic_word": "أاختبآ",
+                "english_translation": "Hide.",
+                "phonetic_pronunciation": "OAxtbM"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أاستبرآ",
+                "english_translation": "Excuse me.",
+                "phonetic_pronunciation": "OAstbrM"
+            },
+            {
+                "arabic_word": "أاستبطآ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OAstbTM"
+            },
+            {
+                "arabic_word": "أاستقرآ",
+                "english_translation": "Settle down.",
+                "phonetic_pronunciation": "OAstqrM"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "فلتتباطآ",
+                "english_translation": "Hang in there.",
+                "phonetic_pronunciation": "flttbATM"
+            },
+            {
+                "arabic_word": "فلتتفاجآ",
+                "english_translation": "Surprise.",
+                "phonetic_pronunciation": "flttfAjM"
+            },
+            {
+                "arabic_word": "فلتتلألآ",
+                "english_translation": "Come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on, come on.",
+                "phonetic_pronunciation": "flttlOlM"
+            }
+        ]
+    },
+    "eee": {
+        "3": [
+            {
+                "arabic_word": "سبإ",
+                "english_translation": "Hey, Spy.",
+                "phonetic_pronunciation": "sbI"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "لسبإ",
+                "english_translation": "- No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no.",
+                "phonetic_pronunciation": "lsbI"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "النبإ",
+                "english_translation": "The prophecy.",
+                "phonetic_pronunciation": "AlnbI"
+            },
+            {
+                "arabic_word": "للملإ",
+                "english_translation": "For the fill.",
+                "phonetic_pronunciation": "llmlI"
+            }
+        ]
+    },
+    "hmz": {
+        "3": [
+            {
+                "arabic_word": "أبء",
+                "english_translation": "Daddy!",
+                "phonetic_pronunciation": "ObC"
+            },
+            {
+                "arabic_word": "أسء",
+                "english_translation": "Worse.",
+                "phonetic_pronunciation": "OsC"
+            },
+            {
+                "arabic_word": "باء",
+                "english_translation": "B",
+                "phonetic_pronunciation": "bAC"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آباء",
+                "english_translation": "Parents.",
+                "phonetic_pronunciation": "MbAC"
+            },
+            {
+                "arabic_word": "آخاء",
+                "english_translation": "Brothers.",
+                "phonetic_pronunciation": "MxAC"
+            },
+            {
+                "arabic_word": "آراء",
+                "english_translation": "Views",
+                "phonetic_pronunciation": "MrAC"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأباء",
+                "english_translation": "Parents.",
+                "phonetic_pronunciation": "OObAC"
+            },
+            {
+                "arabic_word": "أأبوء",
+                "english_translation": "I don't...",
+                "phonetic_pronunciation": "OObwC"
+            },
+            {
+                "arabic_word": "أأجيء",
+                "english_translation": "I'm coming.",
+                "phonetic_pronunciation": "OOjyC"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتراء",
+                "english_translation": "You see...",
+                "phonetic_pronunciation": "OOtrAC"
+            },
+            {
+                "arabic_word": "أأستاء",
+                "english_translation": "I'm upset.",
+                "phonetic_pronunciation": "OOstAC"
+            },
+            {
+                "arabic_word": "أأولاء",
+                "english_translation": "Ooh! Ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh, ooh.",
+                "phonetic_pronunciation": "OOwlAC"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أاستضاء",
+                "english_translation": "Wake up.",
+                "phonetic_pronunciation": "OAstDAC"
+            },
+            {
+                "arabic_word": "أبأولاء",
+                "english_translation": "Your parents...",
+                "phonetic_pronunciation": "ObOwlAC"
+            },
+            {
+                "arabic_word": "أبهؤلاء",
+                "english_translation": "Father of these.",
+                "phonetic_pronunciation": "ObhWlAC"
+            }
+        ]
+    },
+    "baa": {
+        "2": [
+            {
+                "arabic_word": "آب",
+                "english_translation": "Ab.",
+                "phonetic_pronunciation": "Mb"
+            },
+            {
+                "arabic_word": "أب",
+                "english_translation": "Father.",
+                "phonetic_pronunciation": "Ob"
+            },
+            {
+                "arabic_word": "تب",
+                "english_translation": "Shit.",
+                "phonetic_pronunciation": "tb"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آدب",
+                "english_translation": "Literally.",
+                "phonetic_pronunciation": "Mdb"
+            },
+            {
+                "arabic_word": "آرب",
+                "english_translation": "Arb.",
+                "phonetic_pronunciation": "Mrb"
+            },
+            {
+                "arabic_word": "آشب",
+                "english_translation": "Ashpe.",
+                "phonetic_pronunciation": "Mcb"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آداب",
+                "english_translation": "Ethics",
+                "phonetic_pronunciation": "MdAb"
+            },
+            {
+                "arabic_word": "آراب",
+                "english_translation": "Arap.",
+                "phonetic_pronunciation": "MrAb"
+            },
+            {
+                "arabic_word": "أآدب",
+                "english_translation": "I'm polite.",
+                "phonetic_pronunciation": "OMdb"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبوب",
+                "english_translation": "Apop.",
+                "phonetic_pronunciation": "OObwb"
+            },
+            {
+                "arabic_word": "أأتاب",
+                "english_translation": "I'm apprehensive.",
+                "phonetic_pronunciation": "OOtAb"
+            },
+            {
+                "arabic_word": "أأترب",
+                "english_translation": "I'm getting hurt.",
+                "phonetic_pronunciation": "OOtrb"
+            }
+        ]
+    },
+    "taa": {
+        "2": [
+            {
+                "arabic_word": "حت",
+                "english_translation": "Even...",
+                "phonetic_pronunciation": "Ht"
+            },
+            {
+                "arabic_word": "خت",
+                "english_translation": "Circumcision.",
+                "phonetic_pronunciation": "xt"
+            },
+            {
+                "arabic_word": "رت",
+                "english_translation": "Art.",
+                "phonetic_pronunciation": "rt"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبت",
+                "english_translation": "Father.",
+                "phonetic_pronunciation": "Mbt"
+            },
+            {
+                "arabic_word": "آتت",
+                "english_translation": "She came.",
+                "phonetic_pronunciation": "Mtt"
+            },
+            {
+                "arabic_word": "آخت",
+                "english_translation": "Sister.",
+                "phonetic_pronunciation": "Mxt"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آتات",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "MtAt"
+            },
+            {
+                "arabic_word": "آتيت",
+                "english_translation": "I came.",
+                "phonetic_pronunciation": "Mtyt"
+            },
+            {
+                "arabic_word": "آثرت",
+                "english_translation": "I chose.",
+                "phonetic_pronunciation": "Mvrt"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آثمات",
+                "english_translation": "Sinners.",
+                "phonetic_pronunciation": "MvmAt"
+            },
+            {
+                "arabic_word": "آدبات",
+                "english_translation": "Literally.",
+                "phonetic_pronunciation": "MdbAt"
+            },
+            {
+                "arabic_word": "آرمات",
+                "english_translation": "Armat.",
+                "phonetic_pronunciation": "MrmAt"
+            }
+        ]
+    },
+    "tah": {
+        "3": [
+            {
+                "arabic_word": "آفة",
+                "english_translation": "A plague.",
+                "phonetic_pronunciation": "Mfp"
+            },
+            {
+                "arabic_word": "آلة",
+                "english_translation": "Machine",
+                "phonetic_pronunciation": "Mlp"
+            },
+            {
+                "arabic_word": "آمة",
+                "english_translation": "Mother.",
+                "phonetic_pronunciation": "Mmp"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبدة",
+                "english_translation": "Eternal.",
+                "phonetic_pronunciation": "Mbdp"
+            },
+            {
+                "arabic_word": "آبرة",
+                "english_translation": "A needle.",
+                "phonetic_pronunciation": "Mbrp"
+            },
+            {
+                "arabic_word": "آبية",
+                "english_translation": "Abbey.",
+                "phonetic_pronunciation": "Mbyp"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آدمية",
+                "english_translation": "Human.",
+                "phonetic_pronunciation": "Mdmyp"
+            },
+            {
+                "arabic_word": "آرومة",
+                "english_translation": "Aram.",
+                "phonetic_pronunciation": "Mrwmp"
+            },
+            {
+                "arabic_word": "أآلية",
+                "english_translation": "Mechanism",
+                "phonetic_pronunciation": "OMlyp"
+            }
+        ]
+    },
+    "tha": {
+        "2": [
+            {
+                "arabic_word": "بث",
+                "english_translation": "Broadcasting",
+                "phonetic_pronunciation": "bv"
+            },
+            {
+                "arabic_word": "تث",
+                "english_translation": "Teth.",
+                "phonetic_pronunciation": "tv"
+            },
+            {
+                "arabic_word": "جث",
+                "english_translation": "Bodies.",
+                "phonetic_pronunciation": "jv"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آثث",
+                "english_translation": "Feather.",
+                "phonetic_pronunciation": "Mvv"
+            },
+            {
+                "arabic_word": "آنث",
+                "english_translation": "Anth...",
+                "phonetic_pronunciation": "Mnv"
+            },
+            {
+                "arabic_word": "أأث",
+                "english_translation": "Ith...",
+                "phonetic_pronunciation": "OOv"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أآثث",
+                "english_translation": "Feats.",
+                "phonetic_pronunciation": "OMvv"
+            },
+            {
+                "arabic_word": "أأبث",
+                "english_translation": "I'm broadcasting.",
+                "phonetic_pronunciation": "OObv"
+            },
+            {
+                "arabic_word": "أأثث",
+                "english_translation": "Feather.",
+                "phonetic_pronunciation": "OOvv"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبحث",
+                "english_translation": "I'm looking.",
+                "phonetic_pronunciation": "OObHv"
+            },
+            {
+                "arabic_word": "أأبعث",
+                "english_translation": "I'm sending...",
+                "phonetic_pronunciation": "OObEv"
+            },
+            {
+                "arabic_word": "أأثلث",
+                "english_translation": "I'm triangulating.",
+                "phonetic_pronunciation": "OOvlv"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأبتعث",
+                "english_translation": "I'm sniffing.",
+                "phonetic_pronunciation": "OObtEv"
+            },
+            {
+                "arabic_word": "أأتأثث",
+                "english_translation": "I'm talking.",
+                "phonetic_pronunciation": "OOtOvv"
+            },
+            {
+                "arabic_word": "أأتحدث",
+                "english_translation": "I'm talking.",
+                "phonetic_pronunciation": "OOtHdv"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتباحث",
+                "english_translation": "I'm arguing.",
+                "phonetic_pronunciation": "OOtbAHv"
+            },
+            {
+                "arabic_word": "أأتحادث",
+                "english_translation": "Talking.",
+                "phonetic_pronunciation": "OOtHAdv"
+            },
+            {
+                "arabic_word": "أأتوارث",
+                "english_translation": "I'm inheriting.",
+                "phonetic_pronunciation": "OOtwArv"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "إليزابيث",
+                "english_translation": "Elizabeth.",
+                "phonetic_pronunciation": "IlyzAbyv"
+            },
+            {
+                "arabic_word": "الأحاديث",
+                "english_translation": "Talking.",
+                "phonetic_pronunciation": "AlOHAdyv"
+            },
+            {
+                "arabic_word": "الابتعاث",
+                "english_translation": "Resurrection.",
+                "phonetic_pronunciation": "AlAbtEAv"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "الاستحداث",
+                "english_translation": "Development",
+                "phonetic_pronunciation": "AlAstHdAv"
+            },
+            {
+                "arabic_word": "الكومنولث",
+                "english_translation": "Commonwealth",
+                "phonetic_pronunciation": "Alkwmnwlv"
+            },
+            {
+                "arabic_word": "بإليزابيث",
+                "english_translation": "Elizabeth.",
+                "phonetic_pronunciation": "bIlyzAbyv"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "الكومنويلث",
+                "english_translation": "Commonwealth",
+                "phonetic_pronunciation": "Alkwmnwylv"
+            },
+            {
+                "arabic_word": "الكومونولث",
+                "english_translation": "The Commonwealth.",
+                "phonetic_pronunciation": "Alkwmwnwlv"
+            },
+            {
+                "arabic_word": "بالاستحداث",
+                "english_translation": "By developing...",
+                "phonetic_pronunciation": "bAlAstHdAv"
+            }
+        ],
+        "11": [
+            {
+                "arabic_word": "الكومونويلث",
+                "english_translation": "The Commonwealth.",
+                "phonetic_pronunciation": "Alkwmwnwylv"
+            },
+            {
+                "arabic_word": "فبالاستحداث",
+                "english_translation": "By developing...",
+                "phonetic_pronunciation": "fbAlAstHdAv"
+            },
+            {
+                "arabic_word": "فبالكومنولث",
+                "english_translation": "In the Commonwealth.",
+                "phonetic_pronunciation": "fbAlkwmnwlv"
+            }
+        ],
+        "12": [
+            {
+                "arabic_word": "والكومونويلث",
+                "english_translation": "And the Commonwealth.",
+                "phonetic_pronunciation": "wAlkwmwnwylv"
+            }
+        ]
+    },
+    "jim": {
+        "2": [
+            {
+                "arabic_word": "حج",
+                "english_translation": "Hajj.",
+                "phonetic_pronunciation": "Hj"
+            },
+            {
+                "arabic_word": "دج",
+                "english_translation": "Hey, Doug.",
+                "phonetic_pronunciation": "dj"
+            },
+            {
+                "arabic_word": "رج",
+                "english_translation": "Raj!",
+                "phonetic_pronunciation": "rj"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آجج",
+                "english_translation": "Agge.",
+                "phonetic_pronunciation": "Mjj"
+            },
+            {
+                "arabic_word": "أأج",
+                "english_translation": "Agh!",
+                "phonetic_pronunciation": "OOj"
+            },
+            {
+                "arabic_word": "أبج",
+                "english_translation": "Abby.",
+                "phonetic_pronunciation": "Obj"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آزاج",
+                "english_translation": "Azag.",
+                "phonetic_pronunciation": "MzAj"
+            },
+            {
+                "arabic_word": "أأجج",
+                "english_translation": "Agge.",
+                "phonetic_pronunciation": "OOjj"
+            },
+            {
+                "arabic_word": "أأحج",
+                "english_translation": "I'm arguing.",
+                "phonetic_pronunciation": "OOHj"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأؤجج",
+                "english_translation": "I'm awkward.",
+                "phonetic_pronunciation": "OOWjj"
+            },
+            {
+                "arabic_word": "أأبعج",
+                "english_translation": "Come on.",
+                "phonetic_pronunciation": "OObEj"
+            },
+            {
+                "arabic_word": "أأبلج",
+                "english_translation": "Applege.",
+                "phonetic_pronunciation": "OOblj"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأبتهج",
+                "english_translation": "Cheer up.",
+                "phonetic_pronunciation": "OObthj"
+            },
+            {
+                "arabic_word": "أأبرمج",
+                "english_translation": "I'm programming.",
+                "phonetic_pronunciation": "OObrmj"
+            },
+            {
+                "arabic_word": "أأبهرج",
+                "english_translation": "I'm cheering up.",
+                "phonetic_pronunciation": "OObhrj"
+            }
+        ]
+    },
+    "7aa": {
+        "2": [
+            {
+                "arabic_word": "بح",
+                "english_translation": "Uh-huh.",
+                "phonetic_pronunciation": "bH"
+            },
+            {
+                "arabic_word": "جح",
+                "english_translation": "Wow.",
+                "phonetic_pronunciation": "jH"
+            },
+            {
+                "arabic_word": "دح",
+                "english_translation": "Cheer up.",
+                "phonetic_pronunciation": "dH"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أأح",
+                "english_translation": "Uh...",
+                "phonetic_pronunciation": "OOH"
+            },
+            {
+                "arabic_word": "أبح",
+                "english_translation": "I'm... I'm... I'm... I'm... I'm... I'm... I'm... I'm...",
+                "phonetic_pronunciation": "ObH"
+            },
+            {
+                "arabic_word": "أتح",
+                "english_translation": "Awesome.",
+                "phonetic_pronunciation": "OtH"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبح",
+                "english_translation": "I swim.",
+                "phonetic_pronunciation": "OObH"
+            },
+            {
+                "arabic_word": "أأتح",
+                "english_translation": "I'm coming.",
+                "phonetic_pronunciation": "OOtH"
+            },
+            {
+                "arabic_word": "أأجح",
+                "english_translation": "Yeah, yeah.",
+                "phonetic_pronunciation": "OOjH"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأباح",
+                "english_translation": "I'm porning.",
+                "phonetic_pronunciation": "OObAH"
+            },
+            {
+                "arabic_word": "أأبجح",
+                "english_translation": "I'm bragging.",
+                "phonetic_pronunciation": "OObjH"
+            },
+            {
+                "arabic_word": "أأبرح",
+                "english_translation": "I'm leaving.",
+                "phonetic_pronunciation": "OObrH"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأبارح",
+                "english_translation": "I'm off.",
+                "phonetic_pronunciation": "OObArH"
+            },
+            {
+                "arabic_word": "أأتبجح",
+                "english_translation": "I'm bragging.",
+                "phonetic_pronunciation": "OOtbjH"
+            },
+            {
+                "arabic_word": "أأترجح",
+                "english_translation": "I'm swinging.",
+                "phonetic_pronunciation": "OOtrjH"
+            }
+        ]
+    },
+    "kha": {
+        "2": [
+            {
+                "arabic_word": "أخ",
+                "english_translation": "Brother.",
+                "phonetic_pronunciation": "Ox"
+            },
+            {
+                "arabic_word": "بخ",
+                "english_translation": "Blah, blah, blah, blah, blah.",
+                "phonetic_pronunciation": "bx"
+            },
+            {
+                "arabic_word": "جخ",
+                "english_translation": "Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh!",
+                "phonetic_pronunciation": "jx"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أآخ",
+                "english_translation": "Ugh.",
+                "phonetic_pronunciation": "OMx"
+            },
+            {
+                "arabic_word": "أبخ",
+                "english_translation": "Screw it.",
+                "phonetic_pronunciation": "Obx"
+            },
+            {
+                "arabic_word": "أتخ",
+                "english_translation": "Ugh.",
+                "phonetic_pronunciation": "Otx"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبخ",
+                "english_translation": "I'm scolding.",
+                "phonetic_pronunciation": "OObx"
+            },
+            {
+                "arabic_word": "أأتخ",
+                "english_translation": "Ugh.",
+                "phonetic_pronunciation": "OOtx"
+            },
+            {
+                "arabic_word": "أأدخ",
+                "english_translation": "Smoke.",
+                "phonetic_pronunciation": "OOdx"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأباخ",
+                "english_translation": "Spills.",
+                "phonetic_pronunciation": "OObAx"
+            },
+            {
+                "arabic_word": "أأبذخ",
+                "english_translation": "Cheap.",
+                "phonetic_pronunciation": "OObVx"
+            },
+            {
+                "arabic_word": "أأبوخ",
+                "english_translation": "Abbach...",
+                "phonetic_pronunciation": "OObwx"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتراخ",
+                "english_translation": "I'm slacking.",
+                "phonetic_pronunciation": "OOtrAx"
+            },
+            {
+                "arabic_word": "أأترسخ",
+                "english_translation": "I'm rooting.",
+                "phonetic_pronunciation": "OOtrsx"
+            },
+            {
+                "arabic_word": "أأتسلخ",
+                "english_translation": "I'm skinning.",
+                "phonetic_pronunciation": "OOtslx"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتناسخ",
+                "english_translation": "I'm copying.",
+                "phonetic_pronunciation": "OOtnAsx"
+            },
+            {
+                "arabic_word": "أأستصرخ",
+                "english_translation": "I'm screaming.",
+                "phonetic_pronunciation": "OOstSrx"
+            },
+            {
+                "arabic_word": "أأستنسخ",
+                "english_translation": "I clone.",
+                "phonetic_pronunciation": "OOstnsx"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "الانتساخ",
+                "english_translation": "Reproduction",
+                "phonetic_pronunciation": "AlAntsAx"
+            },
+            {
+                "arabic_word": "الانتفاخ",
+                "english_translation": "Bleeding.",
+                "phonetic_pronunciation": "AlAntfAx"
+            },
+            {
+                "arabic_word": "الانسلاخ",
+                "english_translation": "Slaughter.",
+                "phonetic_pronunciation": "AlAnslAx"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "الاستصراخ",
+                "english_translation": "Screaming.",
+                "phonetic_pronunciation": "AlAstSrAx"
+            },
+            {
+                "arabic_word": "الاستنساخ",
+                "english_translation": "Reproduction",
+                "phonetic_pronunciation": "AlAstnsAx"
+            },
+            {
+                "arabic_word": "بالانتفاخ",
+                "english_translation": "With the swelling.",
+                "phonetic_pronunciation": "bAlAntfAx"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "بالاستصراخ",
+                "english_translation": "Screaming.",
+                "phonetic_pronunciation": "bAlAstSrAx"
+            },
+            {
+                "arabic_word": "بالاستنساخ",
+                "english_translation": "Copying.",
+                "phonetic_pronunciation": "bAlAstnsAx"
+            },
+            {
+                "arabic_word": "فالاستصراخ",
+                "english_translation": "Screaming.",
+                "phonetic_pronunciation": "fAlAstSrAx"
+            }
+        ],
+        "11": [
+            {
+                "arabic_word": "فبالاستصراخ",
+                "english_translation": "I'm gonna scream.",
+                "phonetic_pronunciation": "fbAlAstSrAx"
+            },
+            {
+                "arabic_word": "فبالاستنساخ",
+                "english_translation": "By copying.",
+                "phonetic_pronunciation": "fbAlAstnsAx"
+            },
+            {
+                "arabic_word": "فكالاستصراخ",
+                "english_translation": "You're gonna scream.",
+                "phonetic_pronunciation": "fkAlAstSrAx"
+            }
+        ]
+    },
+    "dal": {
+        "2": [
+            {
+                "arabic_word": "أد",
+                "english_translation": "Ed.",
+                "phonetic_pronunciation": "Od"
+            },
+            {
+                "arabic_word": "بد",
+                "english_translation": "Bud.",
+                "phonetic_pronunciation": "bd"
+            },
+            {
+                "arabic_word": "تد",
+                "english_translation": "Ted.",
+                "phonetic_pronunciation": "td"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبد",
+                "english_translation": "Forever.",
+                "phonetic_pronunciation": "Mbd"
+            },
+            {
+                "arabic_word": "آسد",
+                "english_translation": "Lion.",
+                "phonetic_pronunciation": "Msd"
+            },
+            {
+                "arabic_word": "آصد",
+                "english_translation": "Abort.",
+                "phonetic_pronunciation": "MSd"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آباد",
+                "english_translation": "Abad.",
+                "phonetic_pronunciation": "MbAd"
+            },
+            {
+                "arabic_word": "آحاد",
+                "english_translation": "Ones.",
+                "phonetic_pronunciation": "MHAd"
+            },
+            {
+                "arabic_word": "آساد",
+                "english_translation": "Asad.",
+                "phonetic_pronunciation": "MsAd"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأؤكد",
+                "english_translation": "I'm sure.",
+                "phonetic_pronunciation": "OOWkd"
+            },
+            {
+                "arabic_word": "أأؤيد",
+                "english_translation": "I support.",
+                "phonetic_pronunciation": "OOWyd"
+            },
+            {
+                "arabic_word": "أأباد",
+                "english_translation": "Abed.",
+                "phonetic_pronunciation": "OObAd"
+            }
+        ]
+    },
+    "thl": {
+        "2": [
+            {
+                "arabic_word": "إذ",
+                "english_translation": "So...",
+                "phonetic_pronunciation": "IV"
+            },
+            {
+                "arabic_word": "جذ",
+                "english_translation": "Grappy.",
+                "phonetic_pronunciation": "jV"
+            },
+            {
+                "arabic_word": "حذ",
+                "english_translation": "Here you go.",
+                "phonetic_pronunciation": "HV"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آخذ",
+                "english_translation": "I'm taking...",
+                "phonetic_pronunciation": "MxV"
+            },
+            {
+                "arabic_word": "أؤذ",
+                "english_translation": "Hurt.",
+                "phonetic_pronunciation": "OWV"
+            },
+            {
+                "arabic_word": "أبذ",
+                "english_translation": "I'm disgusting.",
+                "phonetic_pronunciation": "ObV"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أآخذ",
+                "english_translation": "I take...",
+                "phonetic_pronunciation": "OMxV"
+            },
+            {
+                "arabic_word": "أأبذ",
+                "english_translation": "I'm... I'm... I'm... I'm... I'm...",
+                "phonetic_pronunciation": "OObV"
+            },
+            {
+                "arabic_word": "أأجذ",
+                "english_translation": "I'm hurting.",
+                "phonetic_pronunciation": "OOjV"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأتأذ",
+                "english_translation": "I'm hurting.",
+                "phonetic_pronunciation": "OOtOV"
+            },
+            {
+                "arabic_word": "أأتخذ",
+                "english_translation": "I'm taking...",
+                "phonetic_pronunciation": "OOtxV"
+            },
+            {
+                "arabic_word": "أأتغذ",
+                "english_translation": "I'm feeding.",
+                "phonetic_pronunciation": "OOtgV"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتعوذ",
+                "english_translation": "I'm in the middle of something.",
+                "phonetic_pronunciation": "OOtEwV"
+            },
+            {
+                "arabic_word": "أأتلذذ",
+                "english_translation": "I'm tasty.",
+                "phonetic_pronunciation": "OOtlVV"
+            },
+            {
+                "arabic_word": "أأتلمذ",
+                "english_translation": "I'm a student.",
+                "phonetic_pronunciation": "OOtlmV"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتتلمذ",
+                "english_translation": "I'm a student.",
+                "phonetic_pronunciation": "OOttlmV"
+            },
+            {
+                "arabic_word": "أأتنابذ",
+                "english_translation": "I'm drooling.",
+                "phonetic_pronunciation": "OOtnAbV"
+            },
+            {
+                "arabic_word": "أأستحوذ",
+                "english_translation": "I'm taking over.",
+                "phonetic_pronunciation": "OOstHwV"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "الالتذاذ",
+                "english_translation": "Pupils.",
+                "phonetic_pronunciation": "AlAltVAV"
+            },
+            {
+                "arabic_word": "الانتباذ",
+                "english_translation": "Abstinence.",
+                "phonetic_pronunciation": "AlAntbAV"
+            },
+            {
+                "arabic_word": "التعاويذ",
+                "english_translation": "Spells.",
+                "phonetic_pronunciation": "AltEAwyV"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "الاستحواذ",
+                "english_translation": "Possession.",
+                "phonetic_pronunciation": "AlAstHwAV"
+            },
+            {
+                "arabic_word": "الاستنفاذ",
+                "english_translation": "Exhaustion",
+                "phonetic_pronunciation": "AlAstnfAV"
+            },
+            {
+                "arabic_word": "الاستنقاذ",
+                "english_translation": "Rescue.",
+                "phonetic_pronunciation": "AlAstnqAV"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "بالاستحواذ",
+                "english_translation": "Possession.",
+                "phonetic_pronunciation": "bAlAstHwAV"
+            },
+            {
+                "arabic_word": "بالاستنقاذ",
+                "english_translation": "By rescuing.",
+                "phonetic_pronunciation": "bAlAstnqAV"
+            },
+            {
+                "arabic_word": "فالاستحواذ",
+                "english_translation": "Possession.",
+                "phonetic_pronunciation": "fAlAstHwAV"
+            }
+        ],
+        "11": [
+            {
+                "arabic_word": "فبالاستحواذ",
+                "english_translation": "Possession.",
+                "phonetic_pronunciation": "fbAlAstHwAV"
+            },
+            {
+                "arabic_word": "فبالاستنقاذ",
+                "english_translation": "By rescuing...",
+                "phonetic_pronunciation": "fbAlAstnqAV"
+            },
+            {
+                "arabic_word": "فكالاستحواذ",
+                "english_translation": "It's like possession.",
+                "phonetic_pronunciation": "fkAlAstHwAV"
+            }
+        ]
+    },
+    "raa": {
+        "2": [
+            {
+                "arabic_word": "آر",
+                "english_translation": "R",
+                "phonetic_pronunciation": "Mr"
+            },
+            {
+                "arabic_word": "بر",
+                "english_translation": "Bree.",
+                "phonetic_pronunciation": "br"
+            },
+            {
+                "arabic_word": "ثر",
+                "english_translation": "Thor.",
+                "phonetic_pronunciation": "vr"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبر",
+                "english_translation": "Abbreviated.",
+                "phonetic_pronunciation": "Mbr"
+            },
+            {
+                "arabic_word": "آثر",
+                "english_translation": "A trail.",
+                "phonetic_pronunciation": "Mvr"
+            },
+            {
+                "arabic_word": "آجر",
+                "english_translation": "Hire.",
+                "phonetic_pronunciation": "Mjr"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبار",
+                "english_translation": "Wells.",
+                "phonetic_pronunciation": "MbAr"
+            },
+            {
+                "arabic_word": "آتزر",
+                "english_translation": "Audrey...",
+                "phonetic_pronunciation": "Mtzr"
+            },
+            {
+                "arabic_word": "آتمر",
+                "english_translation": "I'm going through with it.",
+                "phonetic_pronunciation": "Mtmr"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأؤثر",
+                "english_translation": "I'm touching.",
+                "phonetic_pronunciation": "OOWvr"
+            },
+            {
+                "arabic_word": "أأؤجر",
+                "english_translation": "I'm renting.",
+                "phonetic_pronunciation": "OOWjr"
+            },
+            {
+                "arabic_word": "أأؤخر",
+                "english_translation": "I'm getting late.",
+                "phonetic_pronunciation": "OOWxr"
+            }
+        ]
+    },
+    "zen": {
+        "2": [
+            {
+                "arabic_word": "أز",
+                "english_translation": "Oz.",
+                "phonetic_pronunciation": "Oz"
+            },
+            {
+                "arabic_word": "بز",
+                "english_translation": "Buzz.",
+                "phonetic_pronunciation": "bz"
+            },
+            {
+                "arabic_word": "جز",
+                "english_translation": "Jazz.",
+                "phonetic_pronunciation": "jz"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آرز",
+                "english_translation": "Ares.",
+                "phonetic_pronunciation": "Mrz"
+            },
+            {
+                "arabic_word": "أأز",
+                "english_translation": "Ugh.",
+                "phonetic_pronunciation": "OOz"
+            },
+            {
+                "arabic_word": "أبز",
+                "english_translation": "Abbs.",
+                "phonetic_pronunciation": "Obz"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آدمز",
+                "english_translation": "Adams.",
+                "phonetic_pronunciation": "Mdmz"
+            },
+            {
+                "arabic_word": "آريز",
+                "english_translation": "Ares.",
+                "phonetic_pronunciation": "Mryz"
+            },
+            {
+                "arabic_word": "أآرز",
+                "english_translation": "Ares.",
+                "phonetic_pronunciation": "OMrz"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آدامز",
+                "english_translation": "Adams.",
+                "phonetic_pronunciation": "MdAmz"
+            },
+            {
+                "arabic_word": "آرونز",
+                "english_translation": "Aarons.",
+                "phonetic_pronunciation": "Mrwnz"
+            },
+            {
+                "arabic_word": "أأبتز",
+                "english_translation": "I'm blackmailing.",
+                "phonetic_pronunciation": "OObtz"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأبارز",
+                "english_translation": "Apples.",
+                "phonetic_pronunciation": "OObArz"
+            },
+            {
+                "arabic_word": "أأتبرز",
+                "english_translation": "I'm bragging.",
+                "phonetic_pronunciation": "OOtbrz"
+            },
+            {
+                "arabic_word": "أأتجهز",
+                "english_translation": "I'm getting ready.",
+                "phonetic_pronunciation": "OOtjhz"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتبارز",
+                "english_translation": "Are you kidding me?",
+                "phonetic_pronunciation": "OOtbArz"
+            },
+            {
+                "arabic_word": "أأتجاوز",
+                "english_translation": "I'm overreacting.",
+                "phonetic_pronunciation": "OOtjAwz"
+            },
+            {
+                "arabic_word": "أأتمايز",
+                "english_translation": "I'm different.",
+                "phonetic_pronunciation": "OOtmAyz"
+            }
+        ]
+    },
+    "sin": {
+        "2": [
+            {
+                "arabic_word": "آس",
+                "english_translation": "Sorry.",
+                "phonetic_pronunciation": "Ms"
+            },
+            {
+                "arabic_word": "أس",
+                "english_translation": "S.",
+                "phonetic_pronunciation": "Os"
+            },
+            {
+                "arabic_word": "إس",
+                "english_translation": "S...",
+                "phonetic_pronunciation": "Is"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آنس",
+                "english_translation": "Anse.",
+                "phonetic_pronunciation": "Mns"
+            },
+            {
+                "arabic_word": "آيس",
+                "english_translation": "Ice.",
+                "phonetic_pronunciation": "Mys"
+            },
+            {
+                "arabic_word": "أآس",
+                "english_translation": "I'm sorry.",
+                "phonetic_pronunciation": "OMs"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آرهس",
+                "english_translation": "Arrhs...",
+                "phonetic_pronunciation": "Mrhs"
+            },
+            {
+                "arabic_word": "آناس",
+                "english_translation": "People.",
+                "phonetic_pronunciation": "MnAs"
+            },
+            {
+                "arabic_word": "آونس",
+                "english_translation": "Onus.",
+                "phonetic_pronunciation": "Mwns"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آبنوس",
+                "english_translation": "Abnos.",
+                "phonetic_pronunciation": "Mbnws"
+            },
+            {
+                "arabic_word": "أأؤسس",
+                "english_translation": "I'm building.",
+                "phonetic_pronunciation": "OOWss"
+            },
+            {
+                "arabic_word": "أأبأس",
+                "english_translation": "It's okay.",
+                "phonetic_pronunciation": "OObOs"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "آرتميس",
+                "english_translation": "Artemis.",
+                "phonetic_pronunciation": "Mrtmys"
+            },
+            {
+                "arabic_word": "أأتأسس",
+                "english_translation": "I'm founded.",
+                "phonetic_pronunciation": "OOtOss"
+            },
+            {
+                "arabic_word": "أأتأنس",
+                "english_translation": "I'm forgetting.",
+                "phonetic_pronunciation": "OOtOns"
+            }
+        ]
+    },
+    "shn": {
+        "2": [
+            {
+                "arabic_word": "جش",
+                "english_translation": "Cheese.",
+                "phonetic_pronunciation": "jc"
+            },
+            {
+                "arabic_word": "حش",
+                "english_translation": "Ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah......",
+                "phonetic_pronunciation": "Hc"
+            },
+            {
+                "arabic_word": "خش",
+                "english_translation": "Ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah.....",
+                "phonetic_pronunciation": "xc"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أأش",
+                "english_translation": "H...",
+                "phonetic_pronunciation": "OOc"
+            },
+            {
+                "arabic_word": "أبش",
+                "english_translation": "Absinthe!",
+                "phonetic_pronunciation": "Obc"
+            },
+            {
+                "arabic_word": "أجش",
+                "english_translation": "Bitch.",
+                "phonetic_pronunciation": "Ojc"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبش",
+                "english_translation": "I'm digging.",
+                "phonetic_pronunciation": "OObc"
+            },
+            {
+                "arabic_word": "أأجش",
+                "english_translation": "I'm cheating.",
+                "phonetic_pronunciation": "OOjc"
+            },
+            {
+                "arabic_word": "أأحش",
+                "english_translation": "I'm stuffing.",
+                "phonetic_pronunciation": "OOHc"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آرتيش",
+                "english_translation": "Artish.",
+                "phonetic_pronunciation": "Mrtyc"
+            },
+            {
+                "arabic_word": "أأباش",
+                "english_translation": "Abbash.",
+                "phonetic_pronunciation": "OObAc"
+            },
+            {
+                "arabic_word": "أأبطش",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OObTc"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتحاش",
+                "english_translation": "I'm avoiding.",
+                "phonetic_pronunciation": "OOtHAc"
+            },
+            {
+                "arabic_word": "أأتحرش",
+                "english_translation": "I'm molesting.",
+                "phonetic_pronunciation": "OOtHrc"
+            },
+            {
+                "arabic_word": "أأتخدش",
+                "english_translation": "I'm scratching.",
+                "phonetic_pronunciation": "OOtxdc"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتعايش",
+                "english_translation": "I live.",
+                "phonetic_pronunciation": "OOtEAyc"
+            },
+            {
+                "arabic_word": "أأتناقش",
+                "english_translation": "I'm discussing.",
+                "phonetic_pronunciation": "OOtnAqc"
+            },
+            {
+                "arabic_word": "أأتوشوش",
+                "english_translation": "Atosh.",
+                "phonetic_pronunciation": "OOtwcwc"
+            }
+        ]
+    },
+    "sad": {
+        "2": [
+            {
+                "arabic_word": "جص",
+                "english_translation": "Gum.",
+                "phonetic_pronunciation": "jS"
+            },
+            {
+                "arabic_word": "حص",
+                "english_translation": "Cut.",
+                "phonetic_pronunciation": "HS"
+            },
+            {
+                "arabic_word": "خص",
+                "english_translation": "Special",
+                "phonetic_pronunciation": "xS"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أأص",
+                "english_translation": "Hey.",
+                "phonetic_pronunciation": "OOS"
+            },
+            {
+                "arabic_word": "أبص",
+                "english_translation": "Look.",
+                "phonetic_pronunciation": "ObS"
+            },
+            {
+                "arabic_word": "أتص",
+                "english_translation": "Hang on.",
+                "phonetic_pronunciation": "OtS"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبص",
+                "english_translation": "I'm looking.",
+                "phonetic_pronunciation": "OObS"
+            },
+            {
+                "arabic_word": "أأحص",
+                "english_translation": "I count.",
+                "phonetic_pronunciation": "OOHS"
+            },
+            {
+                "arabic_word": "أأخص",
+                "english_translation": "I'm special.",
+                "phonetic_pronunciation": "OOxS"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبرص",
+                "english_translation": "Leopards.",
+                "phonetic_pronunciation": "OObrS"
+            },
+            {
+                "arabic_word": "أأتقص",
+                "english_translation": "I'm scrubbing.",
+                "phonetic_pronunciation": "OOtqS"
+            },
+            {
+                "arabic_word": "أأحرص",
+                "english_translation": "Make sure.",
+                "phonetic_pronunciation": "OOHrS"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتخرص",
+                "english_translation": "Shut up.",
+                "phonetic_pronunciation": "OOtxrS"
+            },
+            {
+                "arabic_word": "أأتخصص",
+                "english_translation": "I specialize.",
+                "phonetic_pronunciation": "OOtxSS"
+            },
+            {
+                "arabic_word": "أأتخلص",
+                "english_translation": "I'm getting rid of it.",
+                "phonetic_pronunciation": "OOtxlS"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتراقص",
+                "english_translation": "Do you dance?",
+                "phonetic_pronunciation": "OOtrAqS"
+            },
+            {
+                "arabic_word": "أأتناقص",
+                "english_translation": "I'm dropping.",
+                "phonetic_pronunciation": "OOtnAqS"
+            },
+            {
+                "arabic_word": "أأستخلص",
+                "english_translation": "I take it...",
+                "phonetic_pronunciation": "OOstxlS"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "الأفاحيص",
+                "english_translation": "The excrement.",
+                "phonetic_pronunciation": "AlOfAHyS"
+            },
+            {
+                "arabic_word": "الأقاصيص",
+                "english_translation": "Thresholds.",
+                "phonetic_pronunciation": "AlOqASyS"
+            },
+            {
+                "arabic_word": "الإيرباص",
+                "english_translation": "Irbus.",
+                "phonetic_pronunciation": "AlIyrbAS"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "الاستخلاص",
+                "english_translation": "Extraction",
+                "phonetic_pronunciation": "AlAstxlAS"
+            },
+            {
+                "arabic_word": "الاستنقاص",
+                "english_translation": "Deduction",
+                "phonetic_pronunciation": "AlAstnqAS"
+            },
+            {
+                "arabic_word": "بالأفاحيص",
+                "english_translation": "With the grooves.",
+                "phonetic_pronunciation": "bAlOfAHyS"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "الميكروباص",
+                "english_translation": "Microbes.",
+                "phonetic_pronunciation": "AlmykrwbAS"
+            },
+            {
+                "arabic_word": "بالاستخلاص",
+                "english_translation": "By extracting.",
+                "phonetic_pronunciation": "bAlAstxlAS"
+            },
+            {
+                "arabic_word": "فالاستخلاص",
+                "english_translation": "It's deducing.",
+                "phonetic_pronunciation": "fAlAstxlAS"
+            }
+        ]
+    },
+    "dad": {
+        "2": [
+            {
+                "arabic_word": "حض",
+                "english_translation": "Ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah.",
+                "phonetic_pronunciation": "HD"
+            },
+            {
+                "arabic_word": "خض",
+                "english_translation": "Go ahead.",
+                "phonetic_pronunciation": "xD"
+            },
+            {
+                "arabic_word": "رض",
+                "english_translation": "Satisfied.",
+                "phonetic_pronunciation": "rD"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبض",
+                "english_translation": "White.",
+                "phonetic_pronunciation": "MbD"
+            },
+            {
+                "arabic_word": "آرض",
+                "english_translation": "Satisfied.",
+                "phonetic_pronunciation": "MrD"
+            },
+            {
+                "arabic_word": "آمض",
+                "english_translation": "Go ahead.",
+                "phonetic_pronunciation": "MmD"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آباض",
+                "english_translation": "Abbad.",
+                "phonetic_pronunciation": "MbAD"
+            },
+            {
+                "arabic_word": "آراض",
+                "english_translation": "Land.",
+                "phonetic_pronunciation": "MrAD"
+            },
+            {
+                "arabic_word": "أآرض",
+                "english_translation": "I'm running.",
+                "phonetic_pronunciation": "OMrD"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبرض",
+                "english_translation": "I'm okay.",
+                "phonetic_pronunciation": "OObrD"
+            },
+            {
+                "arabic_word": "أأبعض",
+                "english_translation": "Uh, some...",
+                "phonetic_pronunciation": "OObED"
+            },
+            {
+                "arabic_word": "أأبغض",
+                "english_translation": "I hate.",
+                "phonetic_pronunciation": "OObgD"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتبيض",
+                "english_translation": "I'm ovulating.",
+                "phonetic_pronunciation": "OOtbyD"
+            },
+            {
+                "arabic_word": "أأتخفض",
+                "english_translation": "Get down!",
+                "phonetic_pronunciation": "OOtxfD"
+            },
+            {
+                "arabic_word": "أأتراض",
+                "english_translation": "I agree.",
+                "phonetic_pronunciation": "OOtrAD"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأتباغض",
+                "english_translation": "I'm joking.",
+                "phonetic_pronunciation": "OOtbAgD"
+            },
+            {
+                "arabic_word": "أأتراكض",
+                "english_translation": "I'm running.",
+                "phonetic_pronunciation": "OOtrAkD"
+            },
+            {
+                "arabic_word": "أأتعارض",
+                "english_translation": "I disagree.",
+                "phonetic_pronunciation": "OOtEArD"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "الأعاريض",
+                "english_translation": "Lumps.",
+                "phonetic_pronunciation": "AlOEAryD"
+            },
+            {
+                "arabic_word": "الأغاريض",
+                "english_translation": "The Ravens.",
+                "phonetic_pronunciation": "AlOgAryD"
+            },
+            {
+                "arabic_word": "الابيضاض",
+                "english_translation": "White.",
+                "phonetic_pronunciation": "AlAbyDAD"
+            }
+        ]
+    },
+    "6aa": {
+        "2": [
+            {
+                "arabic_word": "بط",
+                "english_translation": "Duck.",
+                "phonetic_pronunciation": "bT"
+            },
+            {
+                "arabic_word": "حط",
+                "english_translation": "Get down!",
+                "phonetic_pronunciation": "HT"
+            },
+            {
+                "arabic_word": "خط",
+                "english_translation": "Line",
+                "phonetic_pronunciation": "xT"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أبط",
+                "english_translation": "Hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey, hey.",
+                "phonetic_pronunciation": "ObT"
+            },
+            {
+                "arabic_word": "أحط",
+                "english_translation": "Knock it off.",
+                "phonetic_pronunciation": "OHT"
+            },
+            {
+                "arabic_word": "أخط",
+                "english_translation": "Wrong.",
+                "phonetic_pronunciation": "OxT"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آباط",
+                "english_translation": "Spells.",
+                "phonetic_pronunciation": "MbAT"
+            },
+            {
+                "arabic_word": "أأبط",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OObT"
+            },
+            {
+                "arabic_word": "أأحط",
+                "english_translation": "I'm down.",
+                "phonetic_pronunciation": "OOHT"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبسط",
+                "english_translation": "Simpler.",
+                "phonetic_pronunciation": "OObsT"
+            },
+            {
+                "arabic_word": "أأبلط",
+                "english_translation": "Apple.",
+                "phonetic_pronunciation": "OOblT"
+            },
+            {
+                "arabic_word": "أأتخط",
+                "english_translation": "I'm overreacting.",
+                "phonetic_pronunciation": "OOtxT"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأباسط",
+                "english_translation": "I'm just saying...",
+                "phonetic_pronunciation": "OObAsT"
+            },
+            {
+                "arabic_word": "أأتأبط",
+                "english_translation": "I'm stalling.",
+                "phonetic_pronunciation": "OOtObT"
+            },
+            {
+                "arabic_word": "أأتبسط",
+                "english_translation": "Streaming up.",
+                "phonetic_pronunciation": "OOtbsT"
+            }
+        ]
+    },
+    "zaa": {
+        "2": [
+            {
+                "arabic_word": "بظ",
+                "english_translation": "Ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah, ah.",
+                "phonetic_pronunciation": "bZ"
+            },
+            {
+                "arabic_word": "حظ",
+                "english_translation": "Luck.",
+                "phonetic_pronunciation": "HZ"
+            },
+            {
+                "arabic_word": "شظ",
+                "english_translation": "Fragment.",
+                "phonetic_pronunciation": "cZ"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أبظ",
+                "english_translation": "Stay.",
+                "phonetic_pronunciation": "ObZ"
+            },
+            {
+                "arabic_word": "أحظ",
+                "english_translation": "Lucky.",
+                "phonetic_pronunciation": "OHZ"
+            },
+            {
+                "arabic_word": "أشظ",
+                "english_translation": "Snorting.",
+                "phonetic_pronunciation": "OcZ"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأحظ",
+                "english_translation": "I'm lucky.",
+                "phonetic_pronunciation": "OOHZ"
+            },
+            {
+                "arabic_word": "أأعظ",
+                "english_translation": "Preach.",
+                "phonetic_pronunciation": "OOEZ"
+            },
+            {
+                "arabic_word": "أأغظ",
+                "english_translation": "Oh, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah.",
+                "phonetic_pronunciation": "OOgZ"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبهظ",
+                "english_translation": "I'm waking up.",
+                "phonetic_pronunciation": "OObhZ"
+            },
+            {
+                "arabic_word": "أأتعظ",
+                "english_translation": "I preach.",
+                "phonetic_pronunciation": "OOtEZ"
+            },
+            {
+                "arabic_word": "أأتلظ",
+                "english_translation": "I'm flashing.",
+                "phonetic_pronunciation": "OOtlZ"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتحفظ",
+                "english_translation": "I'm holding.",
+                "phonetic_pronunciation": "OOtHfZ"
+            },
+            {
+                "arabic_word": "أأتغيظ",
+                "english_translation": "I'm getting angry.",
+                "phonetic_pronunciation": "OOtgyZ"
+            },
+            {
+                "arabic_word": "أأتلفظ",
+                "english_translation": "I'm saying...",
+                "phonetic_pronunciation": "OOtlfZ"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأستحفظ",
+                "english_translation": "I keep...",
+                "phonetic_pronunciation": "OOstHfZ"
+            },
+            {
+                "arabic_word": "أأستيقظ",
+                "english_translation": "Wake up.",
+                "phonetic_pronunciation": "OOstyqZ"
+            },
+            {
+                "arabic_word": "أاستحفظ",
+                "english_translation": "I'm being reserved.",
+                "phonetic_pronunciation": "OAstHfZ"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "الاحتفاظ",
+                "english_translation": "Retention",
+                "phonetic_pronunciation": "AlAHtfAZ"
+            },
+            {
+                "arabic_word": "الاغتياظ",
+                "english_translation": "Rejoice.",
+                "phonetic_pronunciation": "AlAgtyAZ"
+            },
+            {
+                "arabic_word": "الاكتظاظ",
+                "english_translation": "Overcrowding",
+                "phonetic_pronunciation": "AlAktZAZ"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "الاستيقاظ",
+                "english_translation": "Wake up.",
+                "phonetic_pronunciation": "AlAstyqAZ"
+            },
+            {
+                "arabic_word": "بالاحتفاظ",
+                "english_translation": "By keeping...",
+                "phonetic_pronunciation": "bAlAHtfAZ"
+            },
+            {
+                "arabic_word": "بالاغتياظ",
+                "english_translation": "By absconding.",
+                "phonetic_pronunciation": "bAlAgtyAZ"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "بالاستيقاظ",
+                "english_translation": "Wake up.",
+                "phonetic_pronunciation": "bAlAstyqAZ"
+            },
+            {
+                "arabic_word": "بعبدالحفيظ",
+                "english_translation": "Abed Hafiz.",
+                "phonetic_pronunciation": "bEbdAlHfyZ"
+            },
+            {
+                "arabic_word": "فالاستيقاظ",
+                "english_translation": "Wake up.",
+                "phonetic_pronunciation": "fAlAstyqAZ"
+            }
+        ],
+        "11": [
+            {
+                "arabic_word": "فبالاستيقاظ",
+                "english_translation": "Wake up.",
+                "phonetic_pronunciation": "fbAlAstyqAZ"
+            },
+            {
+                "arabic_word": "فكالاستيقاظ",
+                "english_translation": "You're like waking up.",
+                "phonetic_pronunciation": "fkAlAstyqAZ"
+            },
+            {
+                "arabic_word": "وبالاستيقاظ",
+                "english_translation": "And by waking up,",
+                "phonetic_pronunciation": "wbAlAstyqAZ"
+            }
+        ]
+    },
+    "3in": {
+        "2": [
+            {
+                "arabic_word": "جع",
+                "english_translation": "Beer.",
+                "phonetic_pronunciation": "jE"
+            },
+            {
+                "arabic_word": "دع",
+                "english_translation": "Let go.",
+                "phonetic_pronunciation": "dE"
+            },
+            {
+                "arabic_word": "ذع",
+                "english_translation": "Piece of shit.",
+                "phonetic_pronunciation": "VE"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أأع",
+                "english_translation": "I know.",
+                "phonetic_pronunciation": "OOE"
+            },
+            {
+                "arabic_word": "أبع",
+                "english_translation": "Sold.",
+                "phonetic_pronunciation": "ObE"
+            },
+            {
+                "arabic_word": "أتع",
+                "english_translation": "You know, I...",
+                "phonetic_pronunciation": "OtE"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبع",
+                "english_translation": "Sold.",
+                "phonetic_pronunciation": "OObE"
+            },
+            {
+                "arabic_word": "أأجع",
+                "english_translation": "I'm a pain.",
+                "phonetic_pronunciation": "OOjE"
+            },
+            {
+                "arabic_word": "أأدع",
+                "english_translation": "I pray.",
+                "phonetic_pronunciation": "OOdE"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبدع",
+                "english_translation": "I'm creative.",
+                "phonetic_pronunciation": "OObdE"
+            },
+            {
+                "arabic_word": "أأبرع",
+                "english_translation": "I'm the best.",
+                "phonetic_pronunciation": "OObrE"
+            },
+            {
+                "arabic_word": "أأبشع",
+                "english_translation": "Ugly.",
+                "phonetic_pronunciation": "OObcE"
+            }
+        ]
+    },
+    "ghn": {
+        "2": [
+            {
+                "arabic_word": "دغ",
+                "english_translation": "Tickle.",
+                "phonetic_pronunciation": "dg"
+            },
+            {
+                "arabic_word": "رغ",
+                "english_translation": "Rig.",
+                "phonetic_pronunciation": "rg"
+            },
+            {
+                "arabic_word": "زغ",
+                "english_translation": "Zig.",
+                "phonetic_pronunciation": "zg"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "أبغ",
+                "english_translation": "Bug.",
+                "phonetic_pronunciation": "Obg"
+            },
+            {
+                "arabic_word": "أثغ",
+                "english_translation": "I'm... I'm... I'm... I'm... I'm... I'm... I'm... I'm... I'm... I'm...",
+                "phonetic_pronunciation": "Ovg"
+            },
+            {
+                "arabic_word": "أرغ",
+                "english_translation": "Argh!",
+                "phonetic_pronunciation": "Org"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبغ",
+                "english_translation": "I'm tobacco.",
+                "phonetic_pronunciation": "OObg"
+            },
+            {
+                "arabic_word": "أأرغ",
+                "english_translation": "Argh!",
+                "phonetic_pronunciation": "OOrg"
+            },
+            {
+                "arabic_word": "أأزغ",
+                "english_translation": "I'm kidding.",
+                "phonetic_pronunciation": "OOzg"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبتغ",
+                "english_translation": "I want to...",
+                "phonetic_pronunciation": "OObtg"
+            },
+            {
+                "arabic_word": "أأبزغ",
+                "english_translation": "I'm emerging.",
+                "phonetic_pronunciation": "OObzg"
+            },
+            {
+                "arabic_word": "أأبلغ",
+                "english_translation": "I'm reporting.",
+                "phonetic_pronunciation": "OOblg"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأبالغ",
+                "english_translation": "I'm exaggerating.",
+                "phonetic_pronunciation": "OObAlg"
+            },
+            {
+                "arabic_word": "أأتبلغ",
+                "english_translation": "I'm reporting.",
+                "phonetic_pronunciation": "OOtblg"
+            },
+            {
+                "arabic_word": "أأتفرغ",
+                "english_translation": "I'm free.",
+                "phonetic_pronunciation": "OOtfrg"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأستسيغ",
+                "english_translation": "I'm begging you.",
+                "phonetic_pronunciation": "OOstsyg"
+            },
+            {
+                "arabic_word": "أأستفرغ",
+                "english_translation": "I'm puking.",
+                "phonetic_pronunciation": "OOstfrg"
+            },
+            {
+                "arabic_word": "أاستساغ",
+                "english_translation": "Assagag.",
+                "phonetic_pronunciation": "OAstsAg"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "الأمازيغ",
+                "english_translation": "The Amazigh.",
+                "phonetic_pronunciation": "AlOmAzyg"
+            },
+            {
+                "arabic_word": "البولنيغ",
+                "english_translation": "Bollings.",
+                "phonetic_pronunciation": "Albwlnyg"
+            },
+            {
+                "arabic_word": "البولينغ",
+                "english_translation": "Bowling.",
+                "phonetic_pronunciation": "Albwlyng"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "الاستفراغ",
+                "english_translation": "Empty.",
+                "phonetic_pronunciation": "AlAstfrAg"
+            },
+            {
+                "arabic_word": "الباركينغ",
+                "english_translation": "Barking.",
+                "phonetic_pronunciation": "AlbArkyng"
+            },
+            {
+                "arabic_word": "الكاستينغ",
+                "english_translation": "Casting.",
+                "phonetic_pronunciation": "AlkAstyng"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "بارمسترونغ",
+                "english_translation": "Parmstrong.",
+                "phonetic_pronunciation": "bArmstrwng"
+            },
+            {
+                "arabic_word": "بالاستفراغ",
+                "english_translation": "Inflammation.",
+                "phonetic_pronunciation": "bAlAstfrAg"
+            },
+            {
+                "arabic_word": "بالكاستينغ",
+                "english_translation": "Balcasting.",
+                "phonetic_pronunciation": "bAlkAstyng"
+            }
+        ],
+        "11": [
+            {
+                "arabic_word": "بجوهانسبورغ",
+                "english_translation": "Johannesburg",
+                "phonetic_pronunciation": "bjwhAnsbwrg"
+            },
+            {
+                "arabic_word": "فبالاستفراغ",
+                "english_translation": "With the emptiness.",
+                "phonetic_pronunciation": "fbAlAstfrAg"
+            },
+            {
+                "arabic_word": "فبستراسبورغ",
+                "english_translation": "Pestrasburgh.",
+                "phonetic_pronunciation": "fbstrAsbwrg"
+            }
+        ],
+        "13": [
+            {
+                "arabic_word": "وسانتبيتربورغ",
+                "english_translation": "St. Petersburg",
+                "phonetic_pronunciation": "wsAntbytrbwrg"
+            }
+        ]
+    },
+    "faa": {
+        "2": [
+            {
+                "arabic_word": "أف",
+                "english_translation": "F",
+                "phonetic_pronunciation": "Of"
+            },
+            {
+                "arabic_word": "تف",
+                "english_translation": "F...",
+                "phonetic_pronunciation": "tf"
+            },
+            {
+                "arabic_word": "جف",
+                "english_translation": "Jeff.",
+                "phonetic_pronunciation": "jf"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آسف",
+                "english_translation": "Sorry.",
+                "phonetic_pronunciation": "Msf"
+            },
+            {
+                "arabic_word": "آفف",
+                "english_translation": "Avv.",
+                "phonetic_pronunciation": "Mff"
+            },
+            {
+                "arabic_word": "آلف",
+                "english_translation": "A thousand.",
+                "phonetic_pronunciation": "Mlf"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آتلف",
+                "english_translation": "Destroy.",
+                "phonetic_pronunciation": "Mtlf"
+            },
+            {
+                "arabic_word": "آلاف",
+                "english_translation": "Thousands.",
+                "phonetic_pronunciation": "MlAf"
+            },
+            {
+                "arabic_word": "آناف",
+                "english_translation": "Anav.",
+                "phonetic_pronunciation": "MnAf"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأتحف",
+                "english_translation": "I'm a masterpiece.",
+                "phonetic_pronunciation": "OOtHf"
+            },
+            {
+                "arabic_word": "أأتخف",
+                "english_translation": "I'm hiding.",
+                "phonetic_pronunciation": "OOtxf"
+            },
+            {
+                "arabic_word": "أأترف",
+                "english_translation": "You know, I'm... I'm... I'm... I'm... I'm... I'm... I'm... I'm... I'm...",
+                "phonetic_pronunciation": "OOtrf"
+            }
+        ]
+    },
+    "kaf": {
+        "2": [
+            {
+                "arabic_word": "بك",
+                "english_translation": "With you.",
+                "phonetic_pronunciation": "bk"
+            },
+            {
+                "arabic_word": "حك",
+                "english_translation": "Itch.",
+                "phonetic_pronunciation": "Hk"
+            },
+            {
+                "arabic_word": "دك",
+                "english_translation": "Dick.",
+                "phonetic_pronunciation": "dk"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبك",
+                "english_translation": "It's okay.",
+                "phonetic_pronunciation": "Mbk"
+            },
+            {
+                "arabic_word": "آتك",
+                "english_translation": "I'm coming.",
+                "phonetic_pronunciation": "Mtk"
+            },
+            {
+                "arabic_word": "آحك",
+                "english_translation": "I'm scratching.",
+                "phonetic_pronunciation": "MHk"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبتك",
+                "english_translation": "Father.",
+                "phonetic_pronunciation": "Mbtk"
+            },
+            {
+                "arabic_word": "آبدك",
+                "english_translation": "Forever.",
+                "phonetic_pronunciation": "Mbdk"
+            },
+            {
+                "arabic_word": "آبرك",
+                "english_translation": "I'm telling you.",
+                "phonetic_pronunciation": "Mbrk"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آباءك",
+                "english_translation": "Your parents.",
+                "phonetic_pronunciation": "MbACk"
+            },
+            {
+                "arabic_word": "آباؤك",
+                "english_translation": "Your parents.",
+                "phonetic_pronunciation": "MbAWk"
+            },
+            {
+                "arabic_word": "آبائك",
+                "english_translation": "Your parents.",
+                "phonetic_pronunciation": "MbAQk"
+            }
+        ]
+    },
+    "lam": {
+        "2": [
+            {
+                "arabic_word": "آل",
+                "english_translation": "Al.",
+                "phonetic_pronunciation": "Ml"
+            },
+            {
+                "arabic_word": "بل",
+                "english_translation": "Yeah.",
+                "phonetic_pronunciation": "bl"
+            },
+            {
+                "arabic_word": "تل",
+                "english_translation": "Tel.",
+                "phonetic_pronunciation": "tl"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبل",
+                "english_translation": "Apple.",
+                "phonetic_pronunciation": "Mbl"
+            },
+            {
+                "arabic_word": "آتل",
+                "english_translation": "Atl.",
+                "phonetic_pronunciation": "Mtl"
+            },
+            {
+                "arabic_word": "آجل",
+                "english_translation": "Yeah.",
+                "phonetic_pronunciation": "Mjl"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبال",
+                "english_translation": "Abaal.",
+                "phonetic_pronunciation": "MbAl"
+            },
+            {
+                "arabic_word": "آبيل",
+                "english_translation": "Abel.",
+                "phonetic_pronunciation": "Mbyl"
+            },
+            {
+                "arabic_word": "آجال",
+                "english_translation": "Deadlines",
+                "phonetic_pronunciation": "MjAl"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آرييل",
+                "english_translation": "Ariel.",
+                "phonetic_pronunciation": "Mryyl"
+            },
+            {
+                "arabic_word": "أأؤجل",
+                "english_translation": "I'm deferring.",
+                "phonetic_pronunciation": "OOWjl"
+            },
+            {
+                "arabic_word": "أأؤهل",
+                "english_translation": "I qualify.",
+                "phonetic_pronunciation": "OOWhl"
+            }
+        ]
+    },
+    "mim": {
+        "2": [
+            {
+                "arabic_word": "أم",
+                "english_translation": "Um...",
+                "phonetic_pronunciation": "Om"
+            },
+            {
+                "arabic_word": "إم",
+                "english_translation": "Em.",
+                "phonetic_pronunciation": "Im"
+            },
+            {
+                "arabic_word": "بم",
+                "english_translation": "Bum.",
+                "phonetic_pronunciation": "bm"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آثم",
+                "english_translation": "A sinner.",
+                "phonetic_pronunciation": "Mvm"
+            },
+            {
+                "arabic_word": "آدم",
+                "english_translation": "Adam.",
+                "phonetic_pronunciation": "Mdm"
+            },
+            {
+                "arabic_word": "آزم",
+                "english_translation": "Assemblage.",
+                "phonetic_pronunciation": "Mzm"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آتكم",
+                "english_translation": "I'm coming.",
+                "phonetic_pronunciation": "Mtkm"
+            },
+            {
+                "arabic_word": "آتلم",
+                "english_translation": "I'm in pain.",
+                "phonetic_pronunciation": "Mtlm"
+            },
+            {
+                "arabic_word": "آتهم",
+                "english_translation": "I give them...",
+                "phonetic_pronunciation": "Mthm"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آبدكم",
+                "english_translation": "Forever.",
+                "phonetic_pronunciation": "Mbdkm"
+            },
+            {
+                "arabic_word": "آبدهم",
+                "english_translation": "Exterminate them.",
+                "phonetic_pronunciation": "Mbdhm"
+            },
+            {
+                "arabic_word": "آبركم",
+                "english_translation": "I tell you what.",
+                "phonetic_pronunciation": "Mbrkm"
+            }
+        ]
+    },
+    "non": {
+        "2": [
+            {
+                "arabic_word": "آن",
+                "english_translation": "Anne.",
+                "phonetic_pronunciation": "Mn"
+            },
+            {
+                "arabic_word": "أن",
+                "english_translation": "That...",
+                "phonetic_pronunciation": "On"
+            },
+            {
+                "arabic_word": "إن",
+                "english_translation": "It's...",
+                "phonetic_pronunciation": "In"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبن",
+                "english_translation": "Son.",
+                "phonetic_pronunciation": "Mbn"
+            },
+            {
+                "arabic_word": "آتن",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "Mtn"
+            },
+            {
+                "arabic_word": "آجن",
+                "english_translation": "I'm going crazy.",
+                "phonetic_pronunciation": "Mjn"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "ءامن",
+                "english_translation": "Clear.",
+                "phonetic_pronunciation": "CAmn"
+            },
+            {
+                "arabic_word": "آبهن",
+                "english_translation": "I care.",
+                "phonetic_pronunciation": "Mbhn"
+            },
+            {
+                "arabic_word": "آتان",
+                "english_translation": "I'm coming.",
+                "phonetic_pronunciation": "MtAn"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آبتين",
+                "english_translation": "Aptin.",
+                "phonetic_pronunciation": "Mbtyn"
+            },
+            {
+                "arabic_word": "آبدكن",
+                "english_translation": "Abedekin.",
+                "phonetic_pronunciation": "Mbdkn"
+            },
+            {
+                "arabic_word": "آبدهن",
+                "english_translation": "Exterminate them.",
+                "phonetic_pronunciation": "Mbdhn"
+            }
+        ]
+    },
+    "haa": {
+        "2": [
+            {
+                "arabic_word": "آه",
+                "english_translation": "Ah.",
+                "phonetic_pronunciation": "Mh"
+            },
+            {
+                "arabic_word": "به",
+                "english_translation": "With it.",
+                "phonetic_pronunciation": "bh"
+            },
+            {
+                "arabic_word": "ته",
+                "english_translation": "Uh-huh.",
+                "phonetic_pronunciation": "th"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبه",
+                "english_translation": "I care.",
+                "phonetic_pronunciation": "Mbh"
+            },
+            {
+                "arabic_word": "آته",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "Mth"
+            },
+            {
+                "arabic_word": "آخه",
+                "english_translation": "Brother.",
+                "phonetic_pronunciation": "Mxh"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبته",
+                "english_translation": "Father.",
+                "phonetic_pronunciation": "Mbth"
+            },
+            {
+                "arabic_word": "آبده",
+                "english_translation": "Exterminate him.",
+                "phonetic_pronunciation": "Mbdh"
+            },
+            {
+                "arabic_word": "آبره",
+                "english_translation": "Finish it.",
+                "phonetic_pronunciation": "Mbrh"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آباءه",
+                "english_translation": "His parents.",
+                "phonetic_pronunciation": "MbACh"
+            },
+            {
+                "arabic_word": "آباؤه",
+                "english_translation": "His parents.",
+                "phonetic_pronunciation": "MbAWh"
+            },
+            {
+                "arabic_word": "آبائه",
+                "english_translation": "His parents.",
+                "phonetic_pronunciation": "MbAQh"
+            }
+        ]
+    },
+    "waw": {
+        "2": [
+            {
+                "arabic_word": "أو",
+                "english_translation": "or",
+                "phonetic_pronunciation": "Ow"
+            },
+            {
+                "arabic_word": "بو",
+                "english_translation": "Bo.",
+                "phonetic_pronunciation": "bw"
+            },
+            {
+                "arabic_word": "تو",
+                "english_translation": "Two.",
+                "phonetic_pronunciation": "tw"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آتو",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "Mtw"
+            },
+            {
+                "arabic_word": "آسو",
+                "english_translation": "Aso.",
+                "phonetic_pronunciation": "Msw"
+            },
+            {
+                "arabic_word": "أآو",
+                "english_translation": "Ow!",
+                "phonetic_pronunciation": "OMw"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبدو",
+                "english_translation": "Abaddo.",
+                "phonetic_pronunciation": "Mbdw"
+            },
+            {
+                "arabic_word": "آثمو",
+                "english_translation": "Sinners.",
+                "phonetic_pronunciation": "Mvmw"
+            },
+            {
+                "arabic_word": "آخذو",
+                "english_translation": "They're taking...",
+                "phonetic_pronunciation": "MxVw"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آدميو",
+                "english_translation": "Adamio.",
+                "phonetic_pronunciation": "Mdmyw"
+            },
+            {
+                "arabic_word": "آنجلو",
+                "english_translation": "Angelo.",
+                "phonetic_pronunciation": "Mnjlw"
+            },
+            {
+                "arabic_word": "أأبدو",
+                "english_translation": "I look...",
+                "phonetic_pronunciation": "OObdw"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "آراميو",
+                "english_translation": "Aramio.",
+                "phonetic_pronunciation": "MrAmyw"
+            },
+            {
+                "arabic_word": "آسيويو",
+                "english_translation": "Asio.",
+                "phonetic_pronunciation": "Msywyw"
+            },
+            {
+                "arabic_word": "آشوريو",
+                "english_translation": "Asurio.",
+                "phonetic_pronunciation": "Mcwryw"
+            }
+        ]
+    },
+    "waa": {
+        "2": [
+            {
+                "arabic_word": "رؤ",
+                "english_translation": "R...",
+                "phonetic_pronunciation": "rW"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "بذؤ",
+                "english_translation": "Filthy.",
+                "phonetic_pronunciation": "bVW"
+            },
+            {
+                "arabic_word": "برؤ",
+                "english_translation": "With visions.",
+                "phonetic_pronunciation": "brW"
+            },
+            {
+                "arabic_word": "بطؤ",
+                "english_translation": "Slow.",
+                "phonetic_pronunciation": "bTW"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أبذؤ",
+                "english_translation": "Filthy.",
+                "phonetic_pronunciation": "ObVW"
+            },
+            {
+                "arabic_word": "أبرؤ",
+                "english_translation": "I'm not.",
+                "phonetic_pronunciation": "ObrW"
+            },
+            {
+                "arabic_word": "أبطؤ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "ObTW"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأجرؤ",
+                "english_translation": "I dare.",
+                "phonetic_pronunciation": "OOjrW"
+            },
+            {
+                "arabic_word": "أتجرؤ",
+                "english_translation": "You dare.",
+                "phonetic_pronunciation": "OtjrW"
+            },
+            {
+                "arabic_word": "أنجرؤ",
+                "english_translation": "I dare.",
+                "phonetic_pronunciation": "OnjrW"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أسيجرؤ",
+                "english_translation": "I'm gonna dare.",
+                "phonetic_pronunciation": "OsyjrW"
+            },
+            {
+                "arabic_word": "الأكمؤ",
+                "english_translation": "Completing.",
+                "phonetic_pronunciation": "AlOkmW"
+            },
+            {
+                "arabic_word": "البؤبؤ",
+                "english_translation": "Pupils",
+                "phonetic_pronunciation": "AlbWbW"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "التباطؤ",
+                "english_translation": "Slow",
+                "phonetic_pronunciation": "AltbATW"
+            },
+            {
+                "arabic_word": "التكافؤ",
+                "english_translation": "Parity",
+                "phonetic_pronunciation": "AltkAfW"
+            },
+            {
+                "arabic_word": "التلألؤ",
+                "english_translation": "Sparkling.",
+                "phonetic_pronunciation": "AltlOlW"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "بالتباطؤ",
+                "english_translation": "Slowly.",
+                "phonetic_pronunciation": "bAltbATW"
+            },
+            {
+                "arabic_word": "بالتكافؤ",
+                "english_translation": "Equivalent.",
+                "phonetic_pronunciation": "bAltkAfW"
+            },
+            {
+                "arabic_word": "بالتلألؤ",
+                "english_translation": "With the twinkle.",
+                "phonetic_pronunciation": "bAltlOlW"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "فبالتباطؤ",
+                "english_translation": "Slowly.",
+                "phonetic_pronunciation": "fbAltbATW"
+            },
+            {
+                "arabic_word": "فبالتكافؤ",
+                "english_translation": "Equivalent.",
+                "phonetic_pronunciation": "fbAltkAfW"
+            },
+            {
+                "arabic_word": "فبالتلألؤ",
+                "english_translation": "With the pearls.",
+                "phonetic_pronunciation": "fbAltlOlW"
+            }
+        ]
+    },
+    "yaa": {
+        "2": [
+            {
+                "arabic_word": "أي",
+                "english_translation": "A...",
+                "phonetic_pronunciation": "Oy"
+            },
+            {
+                "arabic_word": "إي",
+                "english_translation": "E",
+                "phonetic_pronunciation": "Iy"
+            },
+            {
+                "arabic_word": "بي",
+                "english_translation": "Bea.",
+                "phonetic_pronunciation": "by"
+            }
+        ],
+        "3": [
+            {
+                "arabic_word": "آبي",
+                "english_translation": "Abby.",
+                "phonetic_pronunciation": "Mby"
+            },
+            {
+                "arabic_word": "آتي",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "Mty"
+            },
+            {
+                "arabic_word": "آخي",
+                "english_translation": "Brother.",
+                "phonetic_pronunciation": "Mxy"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "آبتي",
+                "english_translation": "Father.",
+                "phonetic_pronunciation": "Mbty"
+            },
+            {
+                "arabic_word": "آبدي",
+                "english_translation": "Abeddi.",
+                "phonetic_pronunciation": "Mbdy"
+            },
+            {
+                "arabic_word": "آبقي",
+                "english_translation": "Stay.",
+                "phonetic_pronunciation": "Mbqy"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "آبائي",
+                "english_translation": "My parents.",
+                "phonetic_pronunciation": "MbAQy"
+            },
+            {
+                "arabic_word": "آبادي",
+                "english_translation": "Abaddi.",
+                "phonetic_pronunciation": "MbAdy"
+            },
+            {
+                "arabic_word": "آباري",
+                "english_translation": "Abari.",
+                "phonetic_pronunciation": "MbAry"
+            }
+        ]
+    },
+    "yea": {
+        "3": [
+            {
+                "arabic_word": "أبئ",
+                "english_translation": "Daddy!",
+                "phonetic_pronunciation": "ObQ"
+            },
+            {
+                "arabic_word": "أجئ",
+                "english_translation": "I'm coming.",
+                "phonetic_pronunciation": "OjQ"
+            },
+            {
+                "arabic_word": "أسئ",
+                "english_translation": "Worse.",
+                "phonetic_pronunciation": "OsQ"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أأبئ",
+                "english_translation": "I don't...",
+                "phonetic_pronunciation": "OObQ"
+            },
+            {
+                "arabic_word": "أأسئ",
+                "english_translation": "Worse.",
+                "phonetic_pronunciation": "OOsQ"
+            },
+            {
+                "arabic_word": "أأضئ",
+                "english_translation": "Light up.",
+                "phonetic_pronunciation": "OODQ"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبدئ",
+                "english_translation": "Start.",
+                "phonetic_pronunciation": "OObdQ"
+            },
+            {
+                "arabic_word": "أأبرئ",
+                "english_translation": "I'm innocent.",
+                "phonetic_pronunciation": "OObrQ"
+            },
+            {
+                "arabic_word": "أأبطئ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OObTQ"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأبتدئ",
+                "english_translation": "Start.",
+                "phonetic_pronunciation": "OObtdQ"
+            },
+            {
+                "arabic_word": "أأجترئ",
+                "english_translation": "Dare I...",
+                "phonetic_pronunciation": "OOjtrQ"
+            },
+            {
+                "arabic_word": "أأختبئ",
+                "english_translation": "I'm hiding.",
+                "phonetic_pronunciation": "OOxtbQ"
+            }
+        ],
+        "7": [
+            {
+                "arabic_word": "أأستبرئ",
+                "english_translation": "I'm absconding.",
+                "phonetic_pronunciation": "OOstbrQ"
+            },
+            {
+                "arabic_word": "أأستبطئ",
+                "english_translation": "Slow down.",
+                "phonetic_pronunciation": "OOstbTQ"
+            },
+            {
+                "arabic_word": "أأستضيئ",
+                "english_translation": "I'm lighting up.",
+                "phonetic_pronunciation": "OOstDyQ"
+            }
+        ],
+        "8": [
+            {
+                "arabic_word": "المتباطئ",
+                "english_translation": "Slow.",
+                "phonetic_pronunciation": "AlmtbATQ"
+            },
+            {
+                "arabic_word": "المتفاجئ",
+                "english_translation": "Surprise.",
+                "phonetic_pronunciation": "AlmtfAjQ"
+            },
+            {
+                "arabic_word": "المتكافئ",
+                "english_translation": "Equal",
+                "phonetic_pronunciation": "AlmtkAfQ"
+            }
+        ],
+        "9": [
+            {
+                "arabic_word": "بالمتباطئ",
+                "english_translation": "Slowly.",
+                "phonetic_pronunciation": "bAlmtbATQ"
+            },
+            {
+                "arabic_word": "بالمتكافئ",
+                "english_translation": "Equivalent.",
+                "phonetic_pronunciation": "bAlmtkAfQ"
+            },
+            {
+                "arabic_word": "بالمتلألئ",
+                "english_translation": "With the luminescence.",
+                "phonetic_pronunciation": "bAlmtlOlQ"
+            }
+        ],
+        "10": [
+            {
+                "arabic_word": "فبالمتباطئ",
+                "english_translation": "Slowly.",
+                "phonetic_pronunciation": "fbAlmtbATQ"
+            },
+            {
+                "arabic_word": "فبالمتكافئ",
+                "english_translation": "Equivalent.",
+                "phonetic_pronunciation": "fbAlmtkAfQ"
+            },
+            {
+                "arabic_word": "فبالمتلألئ",
+                "english_translation": "I'm shiny.",
+                "phonetic_pronunciation": "fbAlmtlOlQ"
+            }
+        ]
+    },
+    "aae": {
+        "3": [
+            {
+                "arabic_word": "آبى",
+                "english_translation": "Abby.",
+                "phonetic_pronunciation": "MbY"
+            },
+            {
+                "arabic_word": "آتى",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "MtY"
+            },
+            {
+                "arabic_word": "آخى",
+                "english_translation": "Brother.",
+                "phonetic_pronunciation": "MxY"
+            }
+        ],
+        "4": [
+            {
+                "arabic_word": "أآبى",
+                "english_translation": "Abby.",
+                "phonetic_pronunciation": "OMbY"
+            },
+            {
+                "arabic_word": "أآتى",
+                "english_translation": "Coming.",
+                "phonetic_pronunciation": "OMtY"
+            },
+            {
+                "arabic_word": "أآخى",
+                "english_translation": "Brother.",
+                "phonetic_pronunciation": "OMxY"
+            }
+        ],
+        "5": [
+            {
+                "arabic_word": "أأبدى",
+                "english_translation": "I look...",
+                "phonetic_pronunciation": "OObdY"
+            },
+            {
+                "arabic_word": "أأبرى",
+                "english_translation": "I need to...",
+                "phonetic_pronunciation": "OObrY"
+            },
+            {
+                "arabic_word": "أأبغى",
+                "english_translation": "Do I?",
+                "phonetic_pronunciation": "OObgY"
+            }
+        ],
+        "6": [
+            {
+                "arabic_word": "أأتأتى",
+                "english_translation": "Will you come?",
+                "phonetic_pronunciation": "OOtOtY"
+            },
+            {
+                "arabic_word": "أأتأذى",
+                "english_translation": "I'm hurt.",
+                "phonetic_pronunciation": "OOtOVY"
+            },
+            {
+                "arabic_word": "أأتأسى",
+                "english_translation": "I'm sorry.",
+                "phonetic_pronunciation": "OOtOsY"
+            }
+        ]
+    }
+}
